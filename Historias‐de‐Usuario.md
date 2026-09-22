@@ -1,39 +1,39 @@
-# 📌MoSCoW
+# 📌 MoSCoW
 
 ```mermaid
 pie title Distribución por prioridad
-    "Must" : 6
-    "Should" : 2
+    "Must" : 7
+    "Should" : 1
     "Could" : 1
     "Won't" : 1
 ```
 
 ## 🔴 Must Have
 
-| # | Historia |
-|---|---|
-| 1 | Como docente, quiero crear una asignación con enunciado, casos de prueba y rúbrica, para que el sistema sepa qué evaluar y los estudiantes qué se espera. |
-| 2 | Como estudiante, quiero subir mi código fuente (archivo/zip), para que el sistema pueda evaluarlo. |
-| 3 | Como sistema, quiero ejecutar el código en un entorno aislado con límites de tiempo y recursos, para evitar que código malicioso o defectuoso afecte el servidor. |
-| 4 | Como sistema, quiero comparar la salida del código contra los casos de prueba esperados, para calcular automáticamente el porcentaje de funcionalidad correcta. |
-| 5 | Como sistema, quiero enviar el código y los resultados de los tests a un LLM con salida estructurada (JSON Schema), para obtener una evaluación cualitativa alineada a la rúbrica del docente. |
-| 6 | Como docente/estudiante, quiero ver un reporte con la calificación desglosada y comentarios línea por línea, para entender qué se hizo bien y qué mejorar. |
+| # | Historia | Funcionalidad relacionada |
+|---|---|---|
+| 1 | Como docente o estudiante, quiero iniciar sesión según mi rol, para acceder de forma segura a las funcionalidades que me corresponden. | **FEAT-1.1** |
+| 2 | Como docente, quiero crear una asignación con enunciado, casos de prueba y rúbrica, para definir qué debe realizar el estudiante y cómo será evaluado. | **FEAT-1.2** |
+| 3 | Como estudiante, quiero subir mi código fuente mediante un archivo o ZIP, para que el sistema pueda evaluarlo. | **FEAT-1.3** |
+| 4 | Como docente, quiero que el código de los estudiantes se ejecute en un entorno aislado con límites de CPU, memoria y tiempo, para proteger el servidor y evitar que una entrega afecte a otras. | **FEAT-2.1 / FEAT-2.2** |
+| 5 | Como docente, quiero que el sistema ejecute los casos de prueba y compare la salida obtenida con la salida esperada, para calcular automáticamente el porcentaje de funcionalidad correcta. | **FEAT-2.3** |
+| 6 | Como docente, quiero que el sistema analice el código y los resultados de las pruebas mediante un LLM con una respuesta estructurada en JSON Schema, para obtener una evaluación cualitativa alineada con la rúbrica. | **FEAT-3.1 / FEAT-3.2** |
+| 7 | Como docente o estudiante, quiero consultar un reporte con la calificación desglosada, los resultados de las pruebas y los comentarios de la evaluación, para comprender qué se hizo correctamente y qué debe mejorarse. | **FEAT-4.1 / FEAT-4.2** |
 
 ## 🟡 Should Have
 
-| # | Historia |
-|---|---|
-| 7 | Como estudiante, quiero consultar el estado de mi entrega (pendiente/procesando/completo), para saber cuándo estará lista sin refrescar constantemente. |
-| 8 | Como docente, quiero que las entregas se procesen en una cola asíncrona, para que el sistema no colapse cuando muchos estudiantes entregan cerca de la fecha límite. |
+| # | Historia | Funcionalidad relacionada |
+|---|---|---|
+| 8 | Como estudiante, quiero consultar el estado de mi entrega —pendiente, procesando, completa o con error— mientras el sistema la procesa mediante una cola asíncrona, para saber cuándo estará disponible mi resultado. | **FEAT-5.1 / FEAT-5.2** |
 
 ## 🟢 Could Have
 
-| # | Historia |
-|---|---|
-| 9 | Como estudiante, quiero conectar mi repositorio Git en lugar de subir un archivo, para entregar más rápido. |
+| # | Historia | Funcionalidad relacionada |
+|---|---|---|
+| 9 | Como estudiante, quiero conectar un repositorio Git en lugar de subir un archivo, para entregar mi código de forma más rápida y automatizada. | **FEAT-6.1** |
 
 ## ⚪ Won't Have (v0.1)
 
-| # | Historia |
-|---|---|
-| 10 | Como docente, quiero que el sistema detecte plagio semántico entre entregas, para identificar copias con variables renombradas. |
+| # | Historia | Funcionalidad relacionada |
+|---|---|---|
+| 10 | Como docente, quiero que el sistema detecte similitudes semánticas entre las entregas, incluso cuando se cambien los nombres de las variables, para identificar posibles casos de plagio. | **FEAT-6.2** |
