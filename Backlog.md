@@ -1,5 +1,3 @@
-# Backlog
-
 Funcionalidades agrupadas por área técnica.
 
 ```mermaid
