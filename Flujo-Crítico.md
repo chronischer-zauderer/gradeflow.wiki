@@ -1,4 +1,3 @@
-# 🔄 Flujo Crítico (MVP v0.1)
 
 El camino mínimo que prueba la propuesta de valor. Todo lo demás es secundario para esta versión.
 
