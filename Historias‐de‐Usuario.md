@@ -1,4 +1,4 @@
-# 📌 Historias de Usuario (MoSCoW)
+# 📌MoSCoW
 
 ```mermaid
 pie title Distribución por prioridad
