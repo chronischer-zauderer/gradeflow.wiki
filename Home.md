@@ -8,6 +8,7 @@ SaaS de autocalificación de tareas de programación: ejecuta pruebas en sandbox
 - [Flujo Crítico](Flujo-Critico)
 - [Backlog](Backlog)
 - [Historias de Usuario (MoSCoW)](Historias-de-Usuario)
+- [Contexto (C4 Nivel 1)](Contexto-(C4-Nivel-1))
 
 ## Enlaces útiles
 
