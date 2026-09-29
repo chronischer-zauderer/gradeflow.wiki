@@ -2,6 +2,10 @@
 
 📦 **GradeFlow** — Plataforma de autocalificación de tareas de programación
 
-[Contexto](Contexto (C4 Nivel 1)) · [Contenedores](Contenedores) · [Módulos](Modulos) · [Backlog](Backlog) · [Historias de Usuario](Historias-de-Usuario) · [Repo](../../) · [Issues](../../issues) · [Projects](../../projects)
+[Home](Home) · [Propuesta de Valor](Propuesta-de-Valor) · [Flujo Crítico](Flujo-Crítico) · [Backlog](Backlog) · [Historias de Usuario](Historias-de-Usuario)
 
-<sub>Documentación de arquitectura — ver `docs/adr/` y `docs/api/` en el repo para contratos y decisiones técnicas.</sub>
+[Arquitectura](Arquitectura) · [Contexto (C4 Nivel 1)](Contexto-(C4-Nivel-1)) · [Contenedores (C4 Nivel 2)](Contenedores-(C4-Nivel-2)) · [Módulos (C4 Nivel 3)](Módulos-(C4-Nivel-3))
+
+[Repo](../../) · [Issues](../../issues) · [Projects](../../projects)
+
+<sub>Contratos de API y ADRs viven en el repo: `docs/api/` y `docs/adr/`.</sub>
