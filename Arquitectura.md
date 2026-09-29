@@ -131,4 +131,4 @@ stateDiagram-v2
 
 ## Toda esta arquitectura fue basada en el siguiente esquema definido por el Equipo
 ---
-![alt](url)
+![Base Arquitectura](https://raw.githubusercontent.com/chronischer-zauderer/gradeflow/main/img/ARQUI.png)
