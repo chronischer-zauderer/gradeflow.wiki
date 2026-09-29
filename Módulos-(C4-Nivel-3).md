@@ -1,4 +1,3 @@
-# Módulos (C4 Nivel 3)
  
 Los módulos de dominio, organizados como módulos Gradle independientes dentro del backend. Cada `app-*` solo arranca y conecta los módulos que necesita; la lógica de negocio vive en los módulos, no en las apps.
  
